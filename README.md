@@ -48,6 +48,9 @@ flightproject/
 ![Flight Price Prediction](screenshots/prediction.png)
 
 ### Algorithm Comparison
-![Algorithm Comparison](screenshots/comparison.png
+![Algorithm Comparison](screenshots/comparison.png)
+
+### Login Page
+![Login Page](screenshots/login.png)
 
 
