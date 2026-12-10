@@ -37,7 +37,8 @@ flightproject/
 ├── flightproject.sql    # MySQL database dump
 ├── manage.py            # Django CLI entry point
 └── requirements.txt     # Python dependencies
-
+---
+```
 ## Screenshots
 
 ### Home Page
@@ -47,4 +48,6 @@ flightproject/
 ![Flight Price Prediction](screenshots/prediction.png)
 
 ### Algorithm Comparison
-![Algorithm Comparison](screenshots/comparison.png)
+![Algorithm Comparison](screenshots/comparison.png
+
+
